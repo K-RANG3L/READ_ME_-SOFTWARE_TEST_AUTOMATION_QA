@@ -1,0 +1,13 @@
+# CS 320 Portfolio Reflection
+
+## How can I ensure that my code, program, or software is functional and secure?
+I ensured that my code is functional and secure by using unit testing and validation. In this course, I created tests using JUnit to verify that the ContactService worked correctly and handled invalid data properly. 
+Writing tests helps confirm that the program behaves as expected and helps detect bugs early. Security is supported by validating input, such as checking length limits and preventing invalid values.
+
+## How do I interpret user needs and incorporate them into a program?
+Interpreting user needs begins with understanding the requirements of the system. I review the project requirements and translate them into program features and test cases. 
+In the contact service project, I implemented validation rules for IDs, names, phone numbers, and addresses to meet the specified requirements.
+
+## How do I approach designing software?
+I approach designing software by breaking a problem into smaller components and organizing the code into clear classes with specific responsibilities. 
+This helps me make the program easier to maintain and test. Separating the Contact class from the ContactService class helped structure the program clearly. 
